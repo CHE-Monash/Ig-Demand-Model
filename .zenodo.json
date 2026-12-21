@@ -1,0 +1,72 @@
+{
+  "title": "Ig Demand Model: forecasting immunoglobulin demand and costs from bispecific antibodies and CAR T-cell therapy in myeloma",
+  "upload_type": "software",
+  "description": "Code, inputs, documentation and outputs for the article 'Forecasting immunoglobulin demand and costs from bispecific antibodies and CAR T-cell therapy in myeloma'. The model estimates the additional immunoglobulin that BCMA-directed bispecific antibodies and CAR T-cell therapy for multiple myeloma will require in Australia from 2027 to 2036, in grams and in dollars.",
+  "creators": [
+    {
+      "name": "Irving, Adam",
+      "affiliation": "Centre for Health Economics, Monash Business School, Monash University, Melbourne, Australia; Transfusion Research Unit, School of Public Health and Preventive Medicine, Monash University, Melbourne, Australia"
+    },
+    {
+      "name": "Wight, Joel",
+      "affiliation": "Townsville University Hospital, Townsville, Australia; James Cook University, School of Medicine, Townsville, Australia"
+    },
+    {
+      "name": "Kamel, Kirollos",
+      "affiliation": "Townsville Hospital and Health Service, Townsville, Australia; Pathology Queensland, Townsville, Australia"
+    },
+    {
+      "name": "Wood, Erica M",
+      "affiliation": "Transfusion Research Unit, School of Public Health and Preventive Medicine, Monash University, Melbourne, Australia; Department of Clinical Haematology, Monash Health, Melbourne, Australia"
+    },
+    {
+      "name": "McQuilten, Zoe K",
+      "affiliation": "Transfusion Research Unit, School of Public Health and Preventive Medicine, Monash University, Melbourne, Australia"
+    },
+    {
+      "name": "Dyer, Wayne",
+      "affiliation": "Australian Red Cross Lifeblood, Sydney, Australia; The Kirby Institute, University of New South Wales, Sydney, Australia; Medical School, University of Western Australia, Perth, Australia"
+    },
+    {
+      "name": "van den Berg, Stefan",
+      "affiliation": "Sanquin Research, Amsterdam, The Netherlands; Amsterdam institute for Immunology and Infectious diseases, Immunology, Amsterdam, The Netherlands; Amsterdam UMC location Vrije Universiteit Amsterdam, Molecular Cell Biology and Immunology, Amsterdam, The Netherlands"
+    },
+    {
+      "name": "Rispens, Theo",
+      "affiliation": "Sanquin Research, Amsterdam, The Netherlands; Amsterdam institute for Immunology and Infectious diseases, Immunology, Amsterdam, The Netherlands; Amsterdam UMC location Vrije Universiteit Amsterdam, Molecular Cell Biology and Immunology, Amsterdam, The Netherlands"
+    },
+    {
+      "name": "McCaughan, Georgia",
+      "affiliation": "Department of Haematology, St Vincent's Hospital Sydney, Sydney, Australia; School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney, Australia"
+    },
+    {
+      "name": "Spencer, Andrew",
+      "affiliation": "Malignant Haematology and Stem Cell Transplantation Service, Alfred Health-Monash University, Melbourne, Australia"
+    },
+    {
+      "name": "Mollee, Peter",
+      "affiliation": "Princess Alexandra Hospital, The University of Queensland, Brisbane, Australia"
+    },
+    {
+      "name": "Farrugia, Albert",
+      "affiliation": "School of Biomedical Sciences, The University of Western Australia, Perth, Australia"
+    }
+  ],
+  "license": "MIT",
+  "notes": "Code is under the MIT License. Inputs, outputs and documentation are under CC BY 4.0; see LICENSE-DATA.md.",
+  "keywords": [
+    "immunoglobulin",
+    "multiple myeloma",
+    "bispecific antibodies",
+    "CAR T-cell therapy",
+    "demand forecasting",
+    "Australia"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/CHE-Monash/Myeloma-Model",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

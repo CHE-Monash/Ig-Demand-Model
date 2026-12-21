@@ -26,7 +26,7 @@ One row per estimate considered, including those not used, with its population, 
 
 ## Clinician survey
 
-Four inputs come from a structured survey of five haematologist co-authors in October and November 2026, each answering independently: settled fourth-line bispecific uptake, years to reach it, uptake once belantamab is available at an earlier line, and the share of patients already receiving immunoglobulin when a bispecific is started. The base value of each input is the median of the five best estimates, and the simulation interpolates between the five ordered estimates (see Sampling in `README.md`).
+Four inputs come from a structured survey of five haematologist co-authors in October and November 2026, each answering independently: settled fourth-line bispecific uptake, years to reach it, uptake once belantamab is available at an earlier line, and the share of patients already receiving immunoglobulin when a bispecific is started. The base value of each input is the median of the five best estimates, and the simulation interpolates between the five ordered estimates (see Sampling in `MODEL.md`).
 
 **What is published.** The five best estimates for each question, in two places: `estimates.csv` (rows named "Co-author survey, ordered best estimate 1 of 5" to "5 of 5", with one summary row per question) and `output/side_runs/survey_inputs.csv`. They carry no name, initials or comment. They are sorted from lowest to highest within each question, so the position of a value says nothing about who gave it, and the answers of one respondent cannot be linked from one question to the next. Where a clinician gave a range as a best estimate, its midpoint was used.
 
@@ -38,12 +38,12 @@ Four inputs come from a structured survey of five haematologist co-authors in Oc
 
 How it was derived:
 
-- The analysis covered Ig dispensed to patients with myeloma from 1 January 2023 to 30 June 2026.
-- A loading dose was counted when it was additional to the maintenance schedule and was dispensed within 3 weeks of a maintenance dose.
-- The denominator was new courses of maintenance Ig, so a patient with more than one course was counted more than once.
+- The analysis covered immunoglobulin dispensed to patients with myeloma from 1 January 2023 to 30 June 2026.
+- A loading dose was counted when it was dispensed within 3 weeks of a maintenance dose.
+- The denominator was new courses of maintenance immunoglobulin, so a patient with more than one course was counted more than once.
 - 14.7% of these new courses included such a loading dose. The proportion is per course, not per patient.
 
-These were patients with myeloma in general, not recipients of a bispecific antibody or CAR T-cell therapy, so the proportion may not transfer to them. The model gives one 0.4 g/kg loading dose to this proportion of patients newly starting Ig, in both therapy classes and every scenario, and holds it fixed.
+These were patients with myeloma in general, not recipients of a bispecific antibody or CAR T-cell therapy, so the proportion may not transfer to them. The model gives one 0.4 g/kg loading dose to this proportion of patients newly starting immunoglobulin, in both therapy classes and every scenario, and holds it fixed.
 
 ## Patient numbers
 
@@ -70,7 +70,7 @@ Several inputs are aggregates from the Australia and New Zealand Myeloma and Rel
 | `distribution_fit.csv` | Fitted distributions and their implied percentiles |
 | `sampled_inputs.csv` | Mean, percentiles, minimum and maximum of each sampled input across the simulations |
 | `first_order_check.csv`, `first_order_contributions.csv` | First-order cross-check of the simulated variance and each input's contribution (the `delta_method_*` files hold the same check and are kept for compatibility) |
-| `cart_by_year.csv` | Cilta-cel recipients, new Ig starts, extended courses and their grams by year, base case |
+| `cart_by_year.csv` | Cilta-cel recipients, new immunoglobulin starts, extended courses and their grams by year, base case |
 | `sensitivity_sd_fit/` | The whole run repeated with the survey inputs sampled from fitted distributions |
-| `side_runs/` | Separate calculations quoted in the article's supplement (listed in `README.md`) |
+| `side_runs/` | Separate calculations quoted in the article's supplement (listed in `MODEL.md`) |
 | `figures/` | Figures 1 to 4 as PNG, with their captions |

@@ -2,7 +2,7 @@
 
 Part of the [Ig Demand Model](../../README.md) repository. Code, inputs and outputs for the article *Forecasting immunoglobulin demand and costs from bispecific antibodies and CAR T-cell therapy in myeloma* (Irving A, Wight J, Kamel K, et al.).
 
-The model estimates the additional immunoglobulin (Ig) that BCMA-directed bispecific antibodies and CAR T-cell therapy for multiple myeloma will require in Australia from 2027 to 2036, in grams and in dollars, with scenarios for earlier listing, universal prophylaxis and belantamab mafodotin.
+The model estimates the additional immunoglobulin that BCMA-directed bispecific antibodies and CAR T-cell therapy for multiple myeloma will require in Australia from 2027 to 2036, in grams and in dollars, with scenarios for earlier listing, universal prophylaxis and belantamab mafodotin.
 
 ## Running it
 
@@ -22,17 +22,17 @@ Patient numbers at each line of therapy come from the Monash Myeloma Model and a
 
 1. **Fitness**: the share of patients meeting the funded restrictions.
 2. **Uptake**: the share of fit patients who receive the therapy, rising to a plateau.
-3. **Eligibility and treatment**: the share who start Ig, net of those already receiving it.
-4. **Dose and duration**: grams per patient per month, and months on Ig during and after therapy.
+3. **Eligibility and treatment**: the share who start immunoglobulin, net of those already receiving it.
+4. **Dose and duration**: grams per patient per month, and months on immunoglobulin during and after therapy.
 5. **Price**: dollars per gram.
 
-Bispecific antibodies and CAR T-cell therapy are separate arms. They are linked in one direction: Ig courses begun on a bispecific can run into a later CAR T-cell course. Once belantamab is assumed available at an earlier line, fourth-line bispecific uptake falls gradually as belantamab-exposed patients reach fourth line.
+Bispecific antibodies and CAR T-cell therapy are separate arms. They are linked in one direction: immunoglobulin courses begun on a bispecific can run into a later CAR T-cell course. Once belantamab is assumed available at an earlier line, fourth-line bispecific uptake falls gradually as belantamab-exposed patients reach fourth line.
 
 Uncertainty is a second-order Monte Carlo simulation over the sampled parameters. Scenarios are separate runs that reuse the same draws, so differences between scenarios are not simulation noise.
 
 ## Model detail
 
-`MODEL.md` gives the mechanics behind the article's Methods and supplement: the clocks for each Ig course, the evidence behind the durations, extended courses at cilta-cel, the patient pools, uptake and the belantamab phase, sampling, the first-order check, the separate calculations, and the counterfactual.
+`MODEL.md` gives the mechanics behind the article's Methods and supplement: the clocks for each immunoglobulin course, the evidence behind the durations, extended courses at cilta-cel, the patient pools, uptake and the belantamab phase, sampling, the first-order check, the separate calculations, and the counterfactual.
 
 ## Files
 
@@ -53,7 +53,7 @@ Uncertainty is a second-order Monte Carlo simulation over the sampled parameters
 | `upstream/` | The Stata script that extracted the patient numbers from the Monash Myeloma Model, and its output |
 | `ddw_summary.do` | The Stata script that produced the registry aggregates used for dose and fitness. Its output file is not published; the values the model uses are in `parameters.csv` (see `DATA.md`) |
 | `output/` | Tables, figures and the run log of the reported run, and the separate calculations in `output/side_runs/` |
-| `tools/` | Three R scripts for the separate calculations and the end-to-end tests (see Separate calculations) |
+| `tools/` | Three R scripts for the separate calculations and the end-to-end tests (see Separate calculations in `MODEL.md`) |
 
 `DATA.md` describes every input and output file and where the inputs come from. `MODEL.md` gives the mechanics of the model in detail.
 
@@ -65,8 +65,8 @@ Uncertainty is a second-order Monte Carlo simulation over the sampled parameters
 | `no_belantamab` | No displacement of bispecific use by belantamab |
 | `bisp_l3`, `bisp_l3_late` | Bispecifics listed at third line from 1 July 2028 or 1 July 2030 |
 | `bisp_l2`, `bisp_l2_late` | Bispecifics listed at second line from 1 July 2028 or 1 July 2030 (stress tests) |
-| `elig_universal` | Universal Ig prophylaxis |
-| `overlap_subtractive`, `overlap_independent` | Alternative treatments of patients already receiving Ig |
+| `elig_universal` | Universal immunoglobulin prophylaxis |
+| `overlap_subtractive`, `overlap_independent` | Alternative treatments of patients already receiving immunoglobulin |
 
 To add a scenario, add a function in `02_scenarios.R` that edits the parameter vector or the settings.
 

@@ -1,12 +1,12 @@
 # Ig Demand Model
 
-Models of demand for immunoglobulin (Ig) in Australia, from the Centre for Health Economics, Monash University.
+Models of demand for immunoglobulin in Australia, from the Centre for Health Economics, Monash University.
 
 Each analysis is self-contained in its own folder under `analyses/`, with its code, inputs, outputs and a README explaining how to run it.
 
 | Analysis | What it estimates | Article |
 |---|---|---|
-| [`analyses/myeloma-novel-therapies/`](analyses/myeloma-novel-therapies/) | Additional Ig required by BCMA-directed bispecific antibodies and CAR T-cell therapy for multiple myeloma, 2027 to 2036, in grams and dollars, with scenarios for earlier listing, universal prophylaxis and belantamab mafodotin | Irving A, Wight J, Kamel K, et al. *Forecasting immunoglobulin demand and costs from bispecific antibodies and CAR T-cell therapy in myeloma* |
+| [`analyses/myeloma-novel-therapies/`](analyses/myeloma-novel-therapies/) | Additional immunoglobulin required by BCMA-directed bispecific antibodies and CAR T-cell therapy for multiple myeloma, 2027 to 2036, in grams and dollars, with scenarios for earlier listing, universal prophylaxis and belantamab mafodotin | Irving A, Wight J, Kamel K, et al. *Forecasting immunoglobulin demand and costs from bispecific antibodies and CAR T-cell therapy in myeloma* |
 
 The repository currently holds this one analysis.
 

@@ -1,0 +1,8 @@
+key,value
+source,Monash Myeloma Model
+model_version,3.0
+analysis,default (current-practice projection)
+run_date,2026-08-28
+extracted_by,"extract_patient_counts.do (then at analyses/default/ in the Monash Myeloma Model repo; in upstream/ here since 11 Nov 2026), run on the point-estimate simulation (b = 0), 11 Sep 2026"
+placeholder,FALSE
+caveat,"Current-practice projection: assumes the historical treatment pathway continues and does not model the effect of bispecifics or CAR-T on patient flow. No fitness filter applied upstream; fitness fractions are applied in this pipeline."

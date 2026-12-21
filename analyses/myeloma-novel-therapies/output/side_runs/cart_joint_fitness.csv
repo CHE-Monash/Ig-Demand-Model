@@ -1,0 +1,7 @@
+"case","joint_fitness","cumulative_grams_deterministic","change_from_base_pct"
+"product of the 3 proportions (base case)",0.5536296,1302633.22529684,0
+"lower bound, max(0, sum - 2)",0.486,1264955.73959193,-2.89240938840036
+"upper bound, min",0.684,1375264.57136931,5.57573265152405
+"ECOG-kidney odds ratio 0.65, liver independent",0.543170955809196,1296806.55447531,-0.447299416933122
+"ECOG-kidney odds ratio 1.74, liver independent",0.56880815166633,1311089.42884424,0.649162280155657
+"ECOG-kidney odds ratio 4.66, liver independent",0.596918786805506,1326750.29411052,1.85140900334266

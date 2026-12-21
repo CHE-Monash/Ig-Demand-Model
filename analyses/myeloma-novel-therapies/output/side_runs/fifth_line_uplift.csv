@@ -1,0 +1,7 @@
+"case","statistic","cumulative_grams","change_from_base_pct"
+"base","deterministic",1302633.22529684,0
+"fifth-line starts x 1.2","deterministic",1362830.97873034,4.62123583710903
+"fifth-line starts and patients on fifth line at 1 January x 1.2","deterministic",1364320.3307649,4.73556978818843
+"base","median of 40000 draws, seed 20260828",1289719.47625737,0
+"fifth-line starts x 1.2","median of 40000 draws, seed 20260828",1351710.98514569,4.80658856670242
+"fifth-line starts and patients on fifth line at 1 January x 1.2","median of 40000 draws, seed 20260828",1353332.77909414,4.93233637297448

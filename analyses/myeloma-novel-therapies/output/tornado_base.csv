@@ -1,0 +1,16 @@
+"parameter_id","label","evidence","low","high","grams_at_low","grams_at_high","base","range_label","swing"
+"uptake_plateaus_bisp_paired","Bispecific uptake plateaus without and with belantamab, moved together between the 2.5th and 97.5th percentiles of their fitted distributions","elicited",0.4575,0.79,1075824.51681602,1938189.5169733,1302633.22529684,"46%, 35% to 79%, 78%",862365.00015728
+"dur_bisp_tail","Ig continuation after bispecific stops","elicited",3,12,891307.514618718,1489663.92014532,1302633.22529684,NA,598356.4055266
+"tx_rate_bisp","Proportion of bispecific initiators who RECEIVE Ig (any receipt, all initiators; capped by elig_bisp; the incident start fraction inc_bisp is derived from it)","estimated",0.46,0.8,997250.914944294,1463360.75706134,1302633.22529684,NA,466109.842117041
+"dur_bisp_ontx","Bispecific time on therapy","elicited",4,9.4,1168938.51557881,1525123.2727377,1302633.22529684,NA,356184.757158891
+"fitness_bisp","Proportion of line-4 patients meeting WHO <=2","estimated",0.684,0.942,1060819.55672081,1363673.56882088,1302633.22529684,NA,302854.012100069
+"fitness_cart_ecog","Proportion of line-5 patients meeting ECOG 0-1","estimated",0.364,0.883,1158335.90256453,1392368.12287099,1302633.22529684,NA,234032.220306461
+"dur_cart_total","CAR-T total Ig duration","elicited",12,24,1200154.34054558,1398300.87334891,1302633.22529684,NA,198146.532803333
+"prevalent_ig_rate","Pre-novel-era prevalent Ig rate among patients reaching L4/L5","elicited",0.15,0.3,1332760.42826522,1151997.21045494,1302633.22529684,NA,180763.217810278
+"uptake_time_to_plateau_bisp","Years to uptake plateau, bispecific antibodies and cilta-cel","elicited",1,3,1383288.83032626,1202992.34211057,1302633.22529684,NA,180296.488215696
+"tx_rate_cart","Proportion of CAR-T recipients who START Ig after infusion (all recipients; capped by elig_cart)","estimated",0.3,0.5,1253840.52578891,1393248.2386687,1302633.22529684,NA,139407.712879788
+"cart_extension_realised","Share of carried CAR-T recipients whose bispecific-era Ig course runs continuously into the CAR-T course","elicited",0.1,1,1262208.21848668,1353164.48380954,1302633.22529684,NA,90956.2653228617
+"elig_bisp","Proportion of bispecific patients reaching IgG <4 g/L (the Criteria gate; caps the treatment rate)","estimated",0.62,1,1254414.96576749,1302633.22529684,1302633.22529684,NA,48218.2595293489
+"fitness_cart_hepatic","Proportion meeting LFTs <=3x ULN at line 5","elicited",0.85,0.99,1270166.32768207,1315619.98434275,1302633.22529684,NA,45453.6566606774
+"fitness_cart_renal_mrdr","Proportion with Cockcroft-Gault CrCl >=40 at diagnosis, reach-L5","estimated",0.81,0.89,1287428.65704767,1316389.73942704,1302633.22529684,NA,28961.0823793716
+"ddw_mean","Mean dose determining weight","estimated",69.9,70.6,1295221.37195233,1308192.11530522,1302633.22529684,NA,12970.7433528844

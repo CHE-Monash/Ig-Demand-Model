@@ -1,0 +1,10 @@
+"scenario","parameter_id","setting","value","cumulative_grams","grams_2036"
+"base","uptake_plateau_cart","low",0.25,1186969.90254422,120646.595537994
+"base","uptake_plateau_cart","base",0.4,1302633.22529684,135030.144491937
+"base","uptake_plateau_cart","high",0.6,1456850.98896699,154208.209763861
+"bisp_l3","dur_bisp_ontx_l3","low",12,2444160.14692881,313006.860701685
+"bisp_l3","dur_bisp_ontx_l3","base",18,2819529.25856008,373185.234199404
+"bisp_l3","dur_bisp_ontx_l3","high",32.4,3617692.28407648,516582.47365519
+"bisp_l3_late","dur_bisp_ontx_l3","low",12,2146852.43413752,313003.463129226
+"bisp_l3_late","dur_bisp_ontx_l3","base",18,2415560.46433907,373174.114560173
+"bisp_l3_late","dur_bisp_ontx_l3","high",32.4,2956867.77501718,518871.770035068

@@ -1,0 +1,5 @@
+"parameter_id","estimate_1","estimate_2","estimate_3","estimate_4","estimate_5","mean","sd","covariance_with_uptake_plateau_bisp"
+"uptake_plateau_bisp",0.45,0.525,0.7,0.7,0.8,0.6375,0.104333200212908,0.0108854166666666
+"uptake_plateau_bisp_belantamab",0.35,0.35,0.4,0.6,0.8,0.48125,0.144562918827755,0.0126302083333333
+"uptake_time_to_plateau_bisp",1,1,2,2,3,1.75,0.595119035711904,NA
+"prevalent_ig_rate",0.15,0.15,0.175,0.2,0.3,0.1875,0.0414578098794426,NA

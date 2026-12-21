@@ -1,0 +1,12 @@
+"quantity","value"
+"cumulative grams, deterministic",1302633.22529684
+"maintenance grams",1290529.84791826
+"loading grams",12103.3773785797
+"loading share of grams",0.00929146988080365
+"infusions",46324.0834031592
+"loading infusions",430.418825696291
+"loading share of infusions",0.00929146988080366
+"factor at 0.5 g/kg, maintenance and loading together",1.25
+"factor at 0.5 g/kg, loading fixed at 0.4 g/kg",1.2476771325298
+"factor at 0.6 g/kg, maintenance and loading together",1.5
+"factor at 0.6 g/kg, loading fixed at 0.4 g/kg",1.4953542650596

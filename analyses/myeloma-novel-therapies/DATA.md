@@ -34,7 +34,7 @@ Four inputs come from a structured survey of five haematologist co-authors in Oc
 
 ## Loading-dose proportion (BloodSTAR)
 
-`loading_fraction` (14.7%) is the only input from BloodSTAR, the National Blood Authority's national system for authorising and dispensing immunoglobulin. The National Blood Authority provided the data for this project. No BloodSTAR record or count is in this repository, and only the proportion is reported.
+`loading_fraction` (14.7%) is the only model input estimated from BloodSTAR, the National Blood Authority's national system for authorising and dispensing immunoglobulin. The National Blood Authority provided the data for this project. No BloodSTAR record or count is in this repository. Only this proportion is reported, with the median dose of immunoglobulin infusions for myeloma, 0.4 g/kg (interquartile range 0.4 to 0.4), which is given in the `dose_gkg` note in `parameters.csv`.
 
 How it was derived:
 

@@ -1,6 +1,7 @@
 {
   "title": "Ig Demand Model: forecasting immunoglobulin demand and costs from bispecific antibodies and CAR T-cell therapy in myeloma",
   "upload_type": "software",
+  "version": "1.0.0",
   "description": "Code, inputs, documentation and outputs for the article 'Forecasting immunoglobulin demand and costs from bispecific antibodies and CAR T-cell therapy in myeloma'. The model estimates the additional immunoglobulin that BCMA-directed bispecific antibodies and CAR T-cell therapy for multiple myeloma will require in Australia from 2027 to 2036, in grams and in dollars.",
   "creators": [
     {

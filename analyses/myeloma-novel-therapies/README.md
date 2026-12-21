@@ -16,6 +16,8 @@ Rscript 00_run.R              # quick check: 5,000 draws, same seed; about 90 se
 
 Run the commands from this folder, or give the path to the script from anywhere; outputs are written to `output/` beside the scripts. The first command reproduces the tables in this repository exactly.
 
+The quick check overwrites the tables in `output/` with 5,000-draw results, and Figure 1 must then be redrawn. To test the code, run `Rscript tools/test_model_behaviours.R` on the files as published. After a quick check, give it the same draws and seed (`Rscript tools/test_model_behaviours.R 5000 20260828`); without them it compares 40,000-draw results with the overwritten tables and reports 2 failures.
+
 ## How the model works
 
 Patient numbers at each line of therapy come from the Monash Myeloma Model and are read from `patients_myeloma_model.csv`. For each year the model then applies, in order:
@@ -76,7 +78,7 @@ The comments in the scripts are the authors' working record. They refer to dated
 
 ## Data availability
 
-All inputs are aggregates. The clinicians' survey answers are published without names, in ascending order within each question (see `DATA.md`). The BloodSTAR data behind the loading-dose proportion were provided by the National Blood Authority and are not public; only the proportion is published. Individual-level MRDR records are not public and are available on application to the MRDR Steering Committee (https://www.mrdr.net.au/). The Monash Myeloma Model is at https://github.com/CHE-Monash/Myeloma-Model.
+All inputs are aggregates. The clinicians' survey answers are published without names, in ascending order within each question (see `DATA.md`). The BloodSTAR data were provided by the National Blood Authority and are not public; only the loading-dose proportion and the median dose with its interquartile range are published. Individual-level MRDR records are not public and are available on application to the MRDR Steering Committee (https://www.mrdr.net.au/). The Monash Myeloma Model is at https://github.com/CHE-Monash/Myeloma-Model.
 
 ## Licence and citation
 
